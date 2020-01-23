@@ -55,7 +55,8 @@ _Establish Functions_
 
 _Problem definition_
 
-          Design a semi-automatic dough/clay ball making machine which should be portable,hygienic and compact in size.
+
+ Design a semi-automatic dough/clay ball making machine which should be portable,hygienic and compact in size.
 It should be easy to open the parts of the machine for cleaning.It should be cost efficient and user friendly.Machine should make 300 balls/hour.It should be operated by 2-3 labourers.It should work for minimum 4-5 hours.Machine should make uniform dough balls.It should give an alert when it is overloaded and should keep a count of dough balls made.And also should give an alert when dough gets over.
 
 
