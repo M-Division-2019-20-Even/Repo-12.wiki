@@ -52,6 +52,6 @@ _Establish Functions_
 |02|Make uniform dough balls at the rate of 300balls/min|
 |03|Display the count of dough balls made|
 |04|Provide notification for new input|
-|
+
 
 
