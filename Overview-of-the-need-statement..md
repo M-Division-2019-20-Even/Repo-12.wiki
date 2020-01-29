@@ -1,4 +1,5 @@
-_Question and answer_
+# 1. PROBLEM DEFINITION
+**1.1 Question and answer**
 
 | Questions   |  Answer  |  Objective/Function/Constraint        |
 | --------------- | ----------------| ----------------- |
@@ -15,7 +16,7 @@ _Question and answer_
 |        9.What other features you expect?                         |*It should be portable and compact in size|Objective|
 |                                 |*It should be easy to open the parts of machine for cleaning and resetting.|Objective|
 
-_Basic Survey and requirements_
+**1.2 Basic Survey and requirements**
 
 | Observation from survey   |  Requirements  |  
 | --------------- | ----------------| 
@@ -24,16 +25,20 @@ _Basic Survey and requirements_
 |Cost|It should be within Rs.3000|
 |Number of seed balls to be prepared per hour|It should be able to make 300 balls/hour|
 
-_Identifying Client's Objectives_
+**1.3 Identifying Client's Objectives**
 
 | Sl.No  |    Objectives       |
 | --------------- | ----------------| 
 |01| Machine should be Semi-automatic.|
 |02|Machine should be portable.|
-|03|Machine should be work efficiently.|
+|03|Machine should work efficiently.|
 |04|Machine should be User-friendly|
+|05|Cost of the machine should be as low as possible|
 
-_Identify constraints_
+**Problem definition version 1.1 :**
+Design a semi automatic seed ball making machine, which is portable and user-friendly. The machine should work efficiently.Cost of the machine should be as low as possible
+
+**1.4 Identify constraints**
 
 | Sl.No  |    Constraints   |
 | --------------- | ----------------| 
@@ -41,10 +46,11 @@ _Identify constraints_
 |02|Dimensions of 5 - 6 cubic ft.|
 |03|Machine should be able to make 300 balls/hour|
 |04|Machine should be able to work efficiently up to 4-5 hours/day|
-|05|It should be operated by 2-3 labourers.|
-|06|Cost of the machine should be within Rs 3000|
 
-_Establish Functions_
+**Problem definition version 1.2 :**
+Design a semi automatic seed ball making machine, which is portable and user-friendly. The machine should work efficiently.Cost of the machine should be as low as possible. Machine must not exceed the volume of 5 - 6 cubic feet, should be able to make 300 balls/hour.Machine should be able to work efficiently up to 4-5 hours/day.
+
+**1.5 Establish Functions**
 
 | Sl.No  |    Functions   |
 | --------------- | ----------------|
@@ -52,16 +58,14 @@ _Establish Functions_
 |02|Make uniform seed balls at the rate of 300 balls/hr|
 |03|Display the count of seed balls made|
 |04|Provide alert when clay gets over|
-|05|ON and OFF mechanism should be there.
-|06|No two balls should mix with each other and form big balls i.e. balls of required size should be made.
-|07|Display the weight of clay.
+|05|ON and OFF mechanism should be there.|
+|06|Water sprinkling mechanism|
+|07|Display the weight of clay.|
 
-_Problem definition_
-
-
- Design a semi-automatic seed ball making machine using clay which should be portable and compact in size.
-It should be easy to open the parts of the machine for cleaning.It should be cost efficient and user friendly.Machine should make 300 balls/hour.It should be operated by 2-3 labourers. It should work for minimum 4-5 hours.Machine should make uniform seed balls.It should give an alert when it is overloaded and should keep a count of seed balls made.And also should give an alert when clay gets over.Machine should weigh the clay.A mechanism should be made to avoid the sticking of clay to the machine.The seed balls should be made of required size.And in ball making process no two balls should mix with each other.In order to avoid this, conveyor belt should be used.On and off mechanism should be there.
-
+**Problem definition version 1.3 :**
+Design a semi-automatic seed ball making machine using clay which should be portable and compact in size.
+It should be cost efficient and user friendly.Machine should make 300 balls/hour. It should work for minimum 4-5 hours/day.It should give an alert when it is overloaded and should keep a count of seed balls made.And also should give an alert when clay gets over.Machine should weigh the clay.Water sprinkling mechanism should be provided.
+A mechanism should be made to avoid the sticking of clay to the machine.The seed balls should be made of required size. 
 
  
 
