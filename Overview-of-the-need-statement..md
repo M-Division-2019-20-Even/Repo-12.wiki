@@ -67,7 +67,4 @@ Design a semi-automatic seed ball making machine using clay which should be port
 It should be cost efficient and user friendly.Machine should make 300 balls/hour. It should work for minimum 4-5 hours/day.It should give an alert when it is overloaded and should keep a count of seed balls made.And also should give an alert when clay gets over.Machine should weigh the clay.Water sprinkling mechanism should be provided.
 A mechanism should be made to avoid the sticking of clay to the machine.The seed balls should be made of required size. 
 
- 
-
-
 
