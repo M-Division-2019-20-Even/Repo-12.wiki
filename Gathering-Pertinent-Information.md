@@ -1,4 +1,4 @@
-| Sl no | Components or Parts used(Electronics or Mechanical) | Mechanism/working principle Identified | Links           |               
+| Sl no | Components or Parts used(Electronics or Mechanical) | Mechanism/working principle Identified |   Links  |               
 | :---  |               :---                                  |                           ---:         |  ---:           |
 |01     | Dc motor(Electrical)|Used in a subsystems where rotatory and linear motion is required.|   https://youtu.be/7iPGN65dDL8                    |
 |02|Gear drives(Mechanical)|Used to transmit power from one location to another|                   https://www.youtube.com/watch?v=zaKrLBcCb8Q          |
