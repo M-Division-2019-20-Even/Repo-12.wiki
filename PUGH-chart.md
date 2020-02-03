@@ -34,28 +34,28 @@ Objectives| Concept 1 | Concept 2 | Concept 3 | Concept 4 |
 
 | Concepts | Objectives | Scores given | Justification |
 | --- | --- | --- | --- |
-| Concept 1 |
+| Concept 1  |
 |    | User-Friendly | Datum |     -     |
 |    | Efficiency | Datum |     -    |
 |    | Portability | Datum |    -     |
 |    | Cost | Datum |     -    |
 |    | Semi-automatic | Datum |    -    |
 |    | Uniformity in size | Datum |    -    |
-| Concept 2 | 
+| Concept 2  | 
 |    | User-Friendly | + | It does not have more manual operation. |
 |    | Efficiency | + | It can make seed balls more efficiently.  |
 |    | Portability | ++ | It can be ported as separate unit. |
 |    | Cost | + | It is cost efficient compared to concept 1. |
 |    | Semi-automatic | + | Only on and off mechanism is manual. |
 |    | Uniformity in size | 0 | It makes uniform sized balls. |
-| Concept 3 | 
+| Concept 3  | 
 |    | User-Friendly | ++ | It is very easy to operate.|
 |    | Efficiency | ++ | It makes large number of seed balls.  |
 |    | Portability | - | It is not easy to port as single unit. |
 |    | Cost | ++ | It is cost efficient compared to other designs. |
 |    | Semi-automatic | - | Manual operations are required. |
 |    | Uniformity in size | - | Uniform sized balls are not formed. |
-| Concept 4 | 
+| Concept 4  | 
 |    | User-Friendly | 0 | It requires the same understanding of the mechanism as datum. |
 |    | Efficiency | - | It has lot of electrical components for operation.  |
 |    | Portability | + | Parts can be dismantled and is portable. |
