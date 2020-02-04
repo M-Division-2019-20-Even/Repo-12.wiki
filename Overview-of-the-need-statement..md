@@ -54,17 +54,13 @@ Design a semi automatic seed ball making machine, which is portable and user-fri
 
 | Sl.No  |    Functions   |
 | --------------- | ----------------|
-|01|Detect the overloading and give alert.|
+|01|Machine should store the clay mixture.|
 |02|Make uniform seed balls at the rate of 300 balls/hr|
-|03|Display the count of seed balls made|
-|04|Provide alert when clay gets over|
-|05|ON and OFF mechanism should be there.|
-|06|Water sprinkling mechanism|
-|07|Display the weight of clay.|
+|03|It should make seed balls.|
+|04|It should give alert when dough gets over.|
 
 **Problem definition version 1.3 :**
 Design a semi-automatic seed ball making machine using clay which should be portable and compact in size.
-It should be cost efficient and user friendly.Machine should make 300 balls/hour. It should work for minimum 4-5 hours/day.It should give an alert when it is overloaded and should keep a count of seed balls made.And also should give an alert when clay gets over.Machine should weigh the clay.Water sprinkling mechanism should be provided.
-A mechanism should be made to avoid the sticking of clay to the machine.The seed balls should be made of required size. 
+It should be cost efficient and user friendly.Machine should make 300 balls/hour. It should work for minimum 4-5 hours/day.It should keep a count of seed balls made.And also should give an alert when clay gets over.Machine should weigh the clay.The seed balls should be made of required size. 
 
 
