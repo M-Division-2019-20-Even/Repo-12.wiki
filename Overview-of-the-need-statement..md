@@ -34,6 +34,7 @@
 |03|Machine should work efficiently.|
 |04|Machine should be User-friendly|
 |05|Cost of the machine should be as low as possible|
+|06|The clay balls should be of uniform size|
 
 **Problem definition version 1.1 :**
 Design a semi automatic seed ball making machine, which is portable and user-friendly. The machine should work efficiently.Cost of the machine should be as low as possible
@@ -57,10 +58,9 @@ Design a semi automatic seed ball making machine, which is portable and user-fri
 |01|Machine should store the clay mixture.|
 |02|Make uniform seed balls at the rate of 300 balls/hr|
 |03|It should make seed balls.|
-|04|It should give alert when dough gets over.|
+|04|It should give alert when clay gets over.|
 
 **Problem definition version 1.3 :**
-Design a semi-automatic seed ball making machine using clay which should be portable and compact in size.
-It should be cost efficient and user friendly.Machine should make 300 balls/hour. It should work for minimum 4-5 hours/day.It should keep a count of seed balls made.And also should give an alert when clay gets over.Machine should weigh the clay.The seed balls should be made of required size. 
+Design a semi-automatic seed ball making machine using clay which should be portable and compact in size.It should make seed balls of even size.It should be cost efficient and user friendly.Machine should make 300 balls/hour. It should work for minimum 4-5 hours/day.It should give an alert when clay gets over.Machine should weigh the clay.The seed balls should be made of required size. 
 
 
