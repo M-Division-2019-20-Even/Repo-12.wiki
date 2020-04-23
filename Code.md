@@ -20,15 +20,15 @@
 <font color="#00979c">int</font> <font color="#000000">laststate2</font> <font color="#434f54">=</font> <font color="#00979c">HIGH</font><font color="#000000">;</font>
 <font color="#00979c">int</font> <font color="#000000">laststate3</font> <font color="#434f54">=</font> <font color="#00979c">HIGH</font><font color="#000000">;</font>
 <font color="#434f54">&#47;&#47;Global variable declaration&#47;&#47;</font>
-<font color="#5e6d03">#include</font> <font color="#434f54">&lt;</font><font color="#d35400">Wire</font><font color="#434f54">.</font><font color="#000000">h</font><font color="#434f54">&gt;</font>
 
-<font color="#5e6d03">#include</font> <font color="#434f54">&lt;</font><font color="#000000">LiquidCrystal_SR</font><font color="#434f54">.</font><font color="#000000">h</font><font color="#434f54">&gt;</font>
+
+<font color="#5e6d03">#include</font> <font color="#434f54">&lt;</font><b><font color="#d35400">LiquidCrystal</font></b><font color="#434f54">.</font><font color="#000000">h</font><font color="#434f54">&gt;</font>
 
 <font color="#434f54">&#47;&#47; Defining LCD and Pins for interfacing.</font>
 
-<font color="#000000">LiquidCrystal_SR</font> <font color="#000000">lcd1</font><font color="#000000">(</font><font color="#000000">6</font><font color="#434f54">,</font> <font color="#000000">5</font><font color="#434f54">,</font> <font color="#000000">9</font><font color="#000000">)</font><font color="#000000">;</font> <font color="#434f54">&#47;&#47;Display 1&#47;&#47;</font>
-<font color="#000000">LiquidCrystal_SR</font> <font color="#000000">lcd2</font><font color="#000000">(</font><font color="#000000">11</font><font color="#434f54">,</font> <font color="#000000">13</font><font color="#434f54">,</font> <font color="#000000">15</font><font color="#000000">)</font><font color="#000000">;</font> <font color="#434f54">&#47;&#47;Display 2&#47;&#47;</font>
-<font color="#000000">LiquidCrystal_SR</font> <font color="#000000">lcd3</font><font color="#000000">(</font><font color="#000000">17</font><font color="#434f54">,</font> <font color="#000000">19</font><font color="#434f54">,</font> <font color="#000000">21</font><font color="#000000">)</font><font color="#000000">;</font> <font color="#434f54">&#47;&#47;Display 3&#47;&#47;</font>
+<b><font color="#d35400">LiquidCrystal</font></b> <font color="#000000">lcd1</font><font color="#000000">(</font><font color="#000000">6</font><font color="#434f54">,</font> <font color="#000000">5</font><font color="#434f54">,</font> <font color="#000000">9</font><font color="#434f54">,</font><font color="#000000">33</font><font color="#434f54">,</font><font color="#000000">34</font><font color="#434f54">,</font><font color="#000000">35</font><font color="#000000">)</font><font color="#000000">;</font> <font color="#434f54">&#47;&#47;Display 1&#47;&#47;</font>
+<b><font color="#d35400">LiquidCrystal</font></b> <font color="#000000">lcd2</font><font color="#000000">(</font><font color="#000000">11</font><font color="#434f54">,</font> <font color="#000000">13</font><font color="#434f54">,</font> <font color="#000000">15</font><font color="#434f54">,</font><font color="#000000">36</font><font color="#434f54">,</font><font color="#000000">37</font><font color="#434f54">,</font><font color="#000000">38</font><font color="#000000">)</font><font color="#000000">;</font> <font color="#434f54">&#47;&#47;Display 2&#47;&#47;</font>
+<b><font color="#d35400">LiquidCrystal</font></b> <font color="#000000">lcd3</font><font color="#000000">(</font><font color="#000000">17</font><font color="#434f54">,</font> <font color="#000000">19</font><font color="#434f54">,</font> <font color="#000000">21</font><font color="#434f54">,</font><font color="#000000">39</font><font color="#434f54">,</font><font color="#000000">40</font><font color="#434f54">,</font><font color="#000000">41</font><font color="#000000">)</font><font color="#000000">;</font> <font color="#434f54">&#47;&#47;Display 3&#47;&#47;</font>
 
 
 
@@ -49,11 +49,11 @@
  &nbsp;<font color="#d35400">pinMode</font><font color="#000000">(</font><font color="#000000">led_4</font><font color="#434f54">,</font><font color="#00979c">OUTPUT</font><font color="#000000">)</font><font color="#000000">;</font>
  &nbsp;<font color="#d35400">pinMode</font><font color="#000000">(</font><font color="#000000">led_5</font><font color="#434f54">,</font><font color="#00979c">OUTPUT</font><font color="#000000">)</font><font color="#000000">;</font>
  &nbsp;<font color="#000000">lcd1</font><font color="#434f54">.</font><font color="#d35400">begin</font><font color="#000000">(</font><font color="#000000">16</font><font color="#434f54">,</font><font color="#000000">2</font><font color="#000000">)</font><font color="#000000">;</font> &nbsp;
-<font color="#000000">lcd1</font><font color="#434f54">.</font><font color="#000000">home</font> <font color="#000000">(</font><font color="#000000">)</font><font color="#000000">;</font> &nbsp;
+<font color="#000000">lcd1</font><font color="#434f54">.</font><font color="#d35400">home</font> <font color="#000000">(</font><font color="#000000">)</font><font color="#000000">;</font> &nbsp;
 <font color="#000000">lcd2</font><font color="#434f54">.</font><font color="#d35400">begin</font><font color="#000000">(</font><font color="#000000">16</font><font color="#434f54">,</font><font color="#000000">2</font><font color="#000000">)</font><font color="#000000">;</font> &nbsp;
-<font color="#000000">lcd2</font><font color="#434f54">.</font><font color="#000000">home</font> <font color="#000000">(</font><font color="#000000">)</font><font color="#000000">;</font>
+<font color="#000000">lcd2</font><font color="#434f54">.</font><font color="#d35400">home</font> <font color="#000000">(</font><font color="#000000">)</font><font color="#000000">;</font>
 <font color="#000000">lcd3</font><font color="#434f54">.</font><font color="#d35400">begin</font><font color="#000000">(</font><font color="#000000">16</font><font color="#434f54">,</font><font color="#000000">2</font><font color="#000000">)</font><font color="#000000">;</font> &nbsp;
-<font color="#000000">lcd3</font><font color="#434f54">.</font><font color="#000000">home</font> <font color="#000000">(</font><font color="#000000">)</font><font color="#000000">;</font> &nbsp;
+<font color="#000000">lcd3</font><font color="#434f54">.</font><font color="#d35400">home</font> <font color="#000000">(</font><font color="#000000">)</font><font color="#000000">;</font> &nbsp;
  
  
 <font color="#000000">}</font>
