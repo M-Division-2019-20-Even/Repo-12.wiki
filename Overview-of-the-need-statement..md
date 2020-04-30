@@ -49,7 +49,7 @@ Design a semi automatic seed ball making machine, which is portable and user-fri
 |04|Each ball should contain only 1-2 seeds|
 
 **Problem definition version 1.2 :**
-Design a semi automatic seed ball making machine, which is portable and user-friendly. The machine should work efficiently.Cost of the machine should be as low as possible. Machine must not exceed the volume of 5 - 6 cubic feet, should be able to make 300 balls/hour.Machine should be able to work efficiently up to 4-5 hours/day.And each seed should contain 1-2 balls only.
+Design a semi automatic seed ball making machine, which is portable and user-friendly. The machine should work efficiently.Cost of the machine should be as low as possible. Machine must not exceed the volume of 5 - 6 cubic feet, should be able to make 300 balls/hour.Machine should be able to work efficiently up to 4-5 hours/day.And each seed should contain 1-2 seeds only.
 
 **1.5 Establish Functions**
 
